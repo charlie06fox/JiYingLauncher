@@ -26,6 +26,7 @@ android {
             keyPassword 'jiying2024'
             storePassword 'jiying2024'
             storeFile file('jiying.keystore')
+            storeType 'JKS'
         }
     }
 
